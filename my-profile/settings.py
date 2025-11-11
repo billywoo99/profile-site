@@ -114,7 +114,7 @@ ROOT_URLCONF = "my-profile.urls"
 TEMPLATES = [
     {
         "BACKEND": "django.template.backends.django.DjangoTemplates",
-        "DIRS": [],
+    "DIRS": [BASE_DIR / "my-profile" / "templates"],
         "APP_DIRS": True,
         "OPTIONS": {
             "context_processors": [
