@@ -1,0 +1,48 @@
+.profile-header {
+    background-color: #0d6efd; /* Bootstrap Primary Blue */
+    color: white;
+    padding: 3rem 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 0.5rem;
+}
+.experience-card, .skills-card {
+    border-left: 4px solid #0d6efd;
+}
+.body-content {
+    padding: 5px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+input[name=message] {
+    width: 80%;
+}
+.message_list th,td {
+    text-align: left;
+    padding-right: 15px;
+}
+
+/* Expose a CSS variable for the navbar active color and use it for the active/hover states.
+   Note: Bootstrap's precompiled CDN CSS may not reference --bs-navbar-active-color, so
+   we explicitly use the variable here and set a default value on `.navbar`. */
+.navbar {
+    --bs-navbar-active-color: #0d6efd;
+    --bs-navbar-padding-y: 0.2rem;
+}
+
+/* Use a filled active style for better contrast on the grey navbar */
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    background-color: var(--bs-navbar-active-color) !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    border-bottom: none;
+    padding: .25rem .6rem;
+    border-radius: .25rem;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--bs-navbar-active-color);
+}
+
+/* Lower navbar buttons with positive margin-top */
+.navbar-nav .nav-link {
+    margin-top: 0.5rem;
+}

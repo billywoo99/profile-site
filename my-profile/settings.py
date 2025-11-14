@@ -88,10 +88,11 @@ INSTALLED_APPS = [
     "whitenoise.runserver_nostatic",
     # "django.contrib.admin",
     # "django.contrib.auth",
-    # "django.contrib.contenttypes",
+    "django.contrib.contenttypes",
     # "django.contrib.sessions",
     # "django.contrib.messages",
     "django.contrib.staticfiles",
+    "my-profile.apps.MyProfileConfig",
 ]
 
 MIDDLEWARE = [
@@ -202,7 +203,14 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/5.2/howto/static-files/
 
 STATIC_ROOT = BASE_DIR / "staticfiles"
-STATIC_URL = "static/"
+# Use a leading slash for the URL and include the project static dir so
+# Django's staticfiles machinery (and collectstatic) can find files placed
+# at my-profile/static/ without needing the project package to be listed in
+# INSTALLED_APPS.
+STATIC_URL = "/static/"
+STATICFILES_DIRS = [
+    BASE_DIR / "my-profile" / "static",
+]
 
 STORAGES = {
     # Enable WhiteNoise's GZip (and Brotli, if installed) compression of static assets:
@@ -226,6 +234,7 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 # `DEBUG=True` (which otherwise makes diagnosing errors much harder in production):
 # https://docs.djangoproject.com/en/5.2/ref/logging/#default-logging-configuration
 # For more advanced logging you may want to try: https://django-structlog.readthedocs.io
+
 LOGGING = {
     "version": 1,
     "disable_existing_loggers": False,
