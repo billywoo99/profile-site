@@ -1,4 +1,5 @@
 
+Shin-woo.com --------------
 ### Deploy on Heroku [Fir](https://devcenter.heroku.com/articles/generations#fir)
 
 By default, apps on [Fir](https://devcenter.heroku.com/articles/generations#fir) use 1X-Classic dynos. To create an app on [Fir](https://devcenter.heroku.com/articles/generations#fir) you'll need to
@@ -96,3 +97,47 @@ o	SSL: enabled
 •	"nodename nor servname provided, or not known": Host field must be the actual RDS hostname, not the Heroku identifier.
 •	"Missing staticfiles manifest entry": Run collectstatic and restart the server.
 •	Template errors: {% extends "base.html" %} must be the first tag in every template.
+
+
+
+### Professional Projects:
+AI/ML & LLM Systems
+LLM‑Powered AI Assistant (0→1 Launch) — Delivered NLU, voice UI, and task‑extraction pipelines; improved user satisfaction 12% and adoption 15% across 50K+ users.
+
+Generative AI Workflow Integration — Built prompt pipelines and evaluation loops; reduced task friction 22% and increased engagement 18%.
+
+AI/ML Automation & Forecasting Platform — Improved forecasting accuracy 30%, reduced analyst cycle times 40%, and unlocked $2M+ annual savings.
+
+Real‑Time Communications (RTC) & Distributed Systems
+Multimodal RTC Platform — Delivered sub‑200ms latency and 99.9% uptime for 1M+ active users across distributed voice/video/messaging infrastructure.
+
+Cloud Modernization (Delta Air Lines, Hertz) — Increased release velocity 20% and reduced infra costs 15% across AWS, GCP, and Azure.
+
+Enterprise Governance, Security & Compliance
+AI Governance & Executive Reporting — Built KPI/OKR frameworks, risk registers, and C‑suite reporting cadences; improved forecasting accuracy 30%.
+
+Regulated Compliance (Boeing) — Closed 12 critical compliance gaps ahead of deadlines; zero audit findings; accelerated closure rates 35%.
+
+Enterprise Platforms & Workflow Automation
+CRM & Workflow Automation — Reduced manual processing 35%, improved data quality 28%, and drove BI adoption for 500+ users.
+
+Enterprise Web & Backend Systems — Owned architecture, integrations, and multi‑year delivery across enterprise and government clients.
+
+Impact Highlights
++12% user satisfaction
+
++15% adoption
+
+–22% task friction
+
++18% engagement
+
++30% forecasting accuracy
+
+–40% deployment cycle times
+
+$2M+ annual savings
+
+99.9% uptime at 1M+ users
+
++35% compliance closure acceleration
